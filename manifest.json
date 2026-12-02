@@ -1,8 +1,6 @@
 {
   "name": "Programa Prima",
   "short_name": "Prima",
-  "start_url": "./",
-  "scope": "./",
   "display": "standalone",
   "background_color": "#E6342A",
   "theme_color": "#E6342A",
@@ -23,5 +21,6 @@
       "type": "image/png",
       "purpose": "maskable"
     }
-  ]
+  ],
+  "id": "/"
 }
